@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Selection - BOGO Offer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>YAY! It's BOGO</h1>
+        </div>
+
+        <div id="product1" class="product-box" onclick="selectProduct(1)">
+            <div class="product-header">
+                <div class="product-left">
+                    <div class="radio-wrapper">
+                        <div class="custom-radio" id="radio1"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title">
+                            <span>1 Unit</span>
+                            <span class="discount-badge">10% Off</span>
+                        </div>
+                        <div class="product-subtitle">Standard Price</div>
+                    </div>
+                </div>
+                <div class="product-right">
+                    <div class="current-price">$10.00 USD</div>
+                    <div class="original-price">$24.00 USD</div>
+                </div>
+            </div>
+            <div class="options-container" id="options1">
+                <div class="options-content">
+                    <div class="option-row">
+                        <div class="option-label">#1</div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="option-row">
+                        <div class="option-label">#2</div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>Colour</option>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="product2" class="product-box" onclick="selectProduct(2)">
+            <span class="popular-badge">MOST POPULAR</span>
+            <div class="product-header">
+                <div class="product-left">
+                    <div class="radio-wrapper">
+                        <div class="custom-radio" id="radio2"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title">
+                            <span>2 Unit</span>
+                            <span class="discount-badge">20% Off</span>
+                        </div>
+                        <div class="product-subtitle">Size</div>
+                    </div>
+                </div>
+                <div class="product-right">
+                    <div class="current-price">$18.00 USD</div>
+                    <div class="original-price">$24.00 USD</div>
+                </div>
+            </div>
+            <div class="options-container" id="options2">
+                <div class="options-content">
+                    <div class="option-row">
+                        <div class="option-label">#1</div>
+                        <div class="select-wrapper">
+                            <select id="size1">
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select id="color1">
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="option-row">
+                        <div class="option-label">#2</div>
+                        <div class="select-wrapper">
+                            <select id="size2">
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select id="color2">
+                                <option>Colour</option>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="product3" class="product-box" onclick="selectProduct(3)">
+            <div class="product-header">
+                <div class="product-left">
+                    <div class="radio-wrapper">
+                        <div class="custom-radio" id="radio3"></div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-title">
+                            <span>3 Unit</span>
+                            <span class="discount-badge">30% Off</span>
+                        </div>
+                        <div class="product-subtitle"></div>
+                    </div>
+                </div>
+                <div class="product-right">
+                    <div class="current-price">$24.00 USD</div>
+                    <div class="original-price">$24.00 USD</div>
+                </div>
+            </div>
+            <div class="options-container" id="options3">
+                <div class="options-content">
+                    <div class="option-row">
+                        <div class="option-label">#1</div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="option-row">
+                        <div class="option-label">#2</div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>S</option>
+                                <option>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                            </select>
+                        </div>
+                        <div class="select-wrapper">
+                            <select>
+                                <option>Colour</option>
+                                <option>Black</option>
+                                <option>White</option>
+                                <option>Red</option>
+                                <option>Blue</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="delivery-total">
+                <span class="free-delivery">Free Delivery</span>
+                <span class="total">Total : $18.00 USD</span>
+            </div>
+            <button class="add-to-cart-btn">Add to Cart</button>
+            <div class="powered-by">@ Powered by Pumper</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
